@@ -1,0 +1,15 @@
+{
+"filepath":"./assets/test_level/sprites/Gladiator.bmp",
+  "format":{
+        "width"         : 32,
+        "height"        : 32,
+        "tileWidth"     : 32,
+        "tileHeight"    : 32
+  },
+  "scale":1,
+  "frames":{
+        "OnlyOneFrame": [0]
+  },
+  "_tileNumComment" : "the integer used to denote the sprite in the tilemap",
+  "TileNumber": 2
+}

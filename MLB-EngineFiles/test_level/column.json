@@ -1,0 +1,15 @@
+{
+"filepath":"./assets/test_level/sprites/Column.bmp",
+  "format":{
+        "width"         : 16,
+        "height"        : 16,
+        "tileWidth"     : 16,
+        "tileHeight"    :16
+  },
+  "scale":2,
+  "frames":{
+        "OnlyOneFrame": [0]
+  },
+  "_tileNumComment" : "the integer used to denote the sprite in the tilemap",
+  "TileNumber": 1
+}
