@@ -1,0 +1,11 @@
+<map id="Graphical Class Hierarchy" name="Graphical Class Hierarchy">
+<area shape="rect" id="Node000000" href="$classcomponents_1_1Component.html" title=" " alt="" coords="5,80,191,105"/>
+<area shape="rect" id="Node000001" href="$classcomponents_1_1AttackComponent.html" title=" " alt="" coords="239,5,466,31"/>
+<area shape="poly" id="edge5_Node000000_Node000001" title=" " alt="" coords="142,72,238,39,284,28,285,33,239,45,144,78"/>
+<area shape="rect" id="Node000002" href="$classcomponents_1_1DieComponent.html" title=" " alt="" coords="249,55,456,80"/>
+<area shape="poly" id="edge6_Node000000_Node000002" title=" " alt="" coords="204,79,249,75,249,80,204,85"/>
+<area shape="rect" id="Node000003" href="$classcomponents_1_1MoveComponent.html" title=" " alt="" coords="242,104,463,129"/>
+<area shape="poly" id="edge7_Node000000_Node000003" title=" " alt="" coords="204,100,242,104,242,109,204,105"/>
+<area shape="rect" id="Node000004" href="$classcomponents_1_1SpawnComponent.html" title=" " alt="" coords="239,153,467,179"/>
+<area shape="poly" id="edge8_Node000000_Node000004" title=" " alt="" coords="146,107,239,138,290,151,288,156,238,143,145,112"/>
+</map>
