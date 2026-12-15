@@ -101,29 +101,46 @@ Classes</h2></td></tr>
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-methods" name="pub-methods"></a>
 Public Member Functions</h2></td></tr>
 <tr class="memitem:a17912d3d5dd1b8351ed66a5a8b6df0b2" id="r_a17912d3d5dd1b8351ed66a5a8b6df0b2"><td class="memItemLeft" align="right" valign="top">&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structengine_1_1GameData.html#a17912d3d5dd1b8351ed66a5a8b6df0b2">this</a> (ResourceManager rm, SDL_Renderer *r, float mapScale=3)</td></tr>
+<tr class="memdesc:a17912d3d5dd1b8351ed66a5a8b6df0b2"><td class="mdescLeft">&#160;</td><td class="mdescRight">Struct to manage all data particular to the governing <a class="el" href="structengine_1_1GameInstance.html">GameInstance</a>. Requires initialized ResourceManager and SDL_Renderer references.  <br /></td></tr>
 <tr class="separator:a17912d3d5dd1b8351ed66a5a8b6df0b2"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aea99499d1d9b5c16d0fbb2d1d16f869c" id="r_aea99499d1d9b5c16d0fbb2d1d16f869c"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structengine_1_1GameData.html#aea99499d1d9b5c16d0fbb2d1d16f869c">UpdateMapRenderScale</a> (float scale)</td></tr>
+<tr class="memdesc:aea99499d1d9b5c16d0fbb2d1d16f869c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Updates the scale at which the map is rendered. Updates mStartX and mStartY to center the map.  <br /></td></tr>
+<tr class="separator:aea99499d1d9b5c16d0fbb2d1d16f869c"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ad9855bf10af27c77c4b99831e6deda42" id="r_ad9855bf10af27c77c4b99831e6deda42"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structengine_1_1GameData.html#ad9855bf10af27c77c4b99831e6deda42">RenderMap</a> (SDL_Renderer *r)</td></tr>
+<tr class="memdesc:ad9855bf10af27c77c4b99831e6deda42"><td class="mdescLeft">&#160;</td><td class="mdescRight">Renders the given MapResource.  <br /></td></tr>
 <tr class="separator:ad9855bf10af27c77c4b99831e6deda42"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a7c459ff3538aa93f4c721bb789a23664" id="r_a7c459ff3538aa93f4c721bb789a23664"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structengine_1_1GameData.html#a7c459ff3538aa93f4c721bb789a23664">LoadEnemyActions</a> ()</td></tr>
+<tr class="memdesc:a7c459ff3538aa93f4c721bb789a23664"><td class="mdescLeft">&#160;</td><td class="mdescRight">Loads the mActionQueue with enemy Actions via Update. Will account for initiative once implemented.  <br /></td></tr>
 <tr class="separator:a7c459ff3538aa93f4c721bb789a23664"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:ae57e42a69dc9941938ba72c5db76eb84" id="r_ae57e42a69dc9941938ba72c5db76eb84"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structengine_1_1GameData.html#ae57e42a69dc9941938ba72c5db76eb84">PlayerIsAlive</a> ()</td></tr>
+<tr class="memdesc:ae57e42a69dc9941938ba72c5db76eb84"><td class="mdescLeft">&#160;</td><td class="mdescRight">Checks if the player GameObject is still instantiated.  <br /></td></tr>
 <tr class="separator:ae57e42a69dc9941938ba72c5db76eb84"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a79bb3b3f7899f060e1a2a89c8329c6fa" id="r_a79bb3b3f7899f060e1a2a89c8329c6fa"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structengine_1_1GameData.html#a79bb3b3f7899f060e1a2a89c8329c6fa">LoadAnimationDelay</a> (float delay)</td></tr>
+<tr class="memdesc:a79bb3b3f7899f060e1a2a89c8329c6fa"><td class="mdescLeft">&#160;</td><td class="mdescRight">Updates mTimer's delay timer to the given amount of time (in milliseconds).  <br /></td></tr>
+<tr class="separator:a79bb3b3f7899f060e1a2a89c8329c6fa"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a4cf95d7bda17b1de561434789264a14a" id="r_a4cf95d7bda17b1de561434789264a14a"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structengine_1_1GameData.html#a4cf95d7bda17b1de561434789264a14a">CreateObjects</a> ()</td></tr>
+<tr class="memdesc:a4cf95d7bda17b1de561434789264a14a"><td class="mdescLeft">&#160;</td><td class="mdescRight">Function to initialize the GameObjects. To be made data-driven.  <br /></td></tr>
 <tr class="separator:a4cf95d7bda17b1de561434789264a14a"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table><table class="memberdecls">
 <tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="pub-attribs" name="pub-attribs"></a>
 Public Attributes</h2></td></tr>
 <tr class="memitem:a83e093f3ebb4f66dbf14a1546bf38cac" id="r_a83e093f3ebb4f66dbf14a1546bf38cac"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structengine_1_1GameData_1_1Timer.html">Timer</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structengine_1_1GameData.html#a83e093f3ebb4f66dbf14a1546bf38cac">mTimer</a></td></tr>
+<tr class="memdesc:a83e093f3ebb4f66dbf14a1546bf38cac"><td class="mdescLeft">&#160;</td><td class="mdescRight">Member struct to govern time keeping responsibilities.  <br /></td></tr>
 <tr class="separator:a83e093f3ebb4f66dbf14a1546bf38cac"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a1e013d0d9c79ef74822d7148ce95106e" id="r_a1e013d0d9c79ef74822d7148ce95106e"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structengine_1_1GameData.html#a1e013d0d9c79ef74822d7148ce95106e">mIsPlayerTurn</a> = true</td></tr>
+<tr class="memdesc:a1e013d0d9c79ef74822d7148ce95106e"><td class="mdescLeft">&#160;</td><td class="mdescRight">Flag to determine whether to Update the player GameObject or the enemy GameObjects.  <br /></td></tr>
 <tr class="separator:a1e013d0d9c79ef74822d7148ce95106e"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a3956d366120a1622c3953f20a25512c5" id="r_a3956d366120a1622c3953f20a25512c5"><td class="memItemLeft" align="right" valign="top">bool&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structengine_1_1GameData.html#a3956d366120a1622c3953f20a25512c5">mStartEnemyTurnFlag</a> = false</td></tr>
+<tr class="memdesc:a3956d366120a1622c3953f20a25512c5"><td class="mdescLeft">&#160;</td><td class="mdescRight">Flag for loading mActionQueue at the beginning of the enemies' turn.  <br /></td></tr>
 <tr class="separator:a3956d366120a1622c3953f20a25512c5"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a30a2cc778737d43b9a66dba747cf1917" id="r_a30a2cc778737d43b9a66dba747cf1917"><td class="memItemLeft" align="right" valign="top">GameObject&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structengine_1_1GameData.html#a30a2cc778737d43b9a66dba747cf1917">mPlayer</a></td></tr>
+<tr class="memdesc:a30a2cc778737d43b9a66dba747cf1917"><td class="mdescLeft">&#160;</td><td class="mdescRight">Reference to the player GameObject.  <br /></td></tr>
 <tr class="separator:a30a2cc778737d43b9a66dba747cf1917"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a35166acbaca2e0fcd6d154805f0d5ab1" id="r_a35166acbaca2e0fcd6d154805f0d5ab1"><td class="memItemLeft" align="right" valign="top">GameObject[]&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structengine_1_1GameData.html#a35166acbaca2e0fcd6d154805f0d5ab1">mEnemies</a></td></tr>
+<tr class="memdesc:a35166acbaca2e0fcd6d154805f0d5ab1"><td class="mdescLeft">&#160;</td><td class="mdescRight">Reference to the enemy GameObjects.  <br /></td></tr>
 <tr class="separator:a35166acbaca2e0fcd6d154805f0d5ab1"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a86f846458e5bfaf5c37d0e0913770593" id="r_a86f846458e5bfaf5c37d0e0913770593"><td class="memItemLeft" align="right" valign="top">Action[]&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structengine_1_1GameData.html#a86f846458e5bfaf5c37d0e0913770593">mActionQueue</a></td></tr>
+<tr class="memdesc:a86f846458e5bfaf5c37d0e0913770593"><td class="mdescLeft">&#160;</td><td class="mdescRight">Holds Actions generated by enemies.  <br /></td></tr>
 <tr class="separator:a86f846458e5bfaf5c37d0e0913770593"><td class="memSeparator" colspan="2">&#160;</td></tr>
 </table>
 <a name="details" id="details"></a><h2 class="groupheader">Detailed Description</h2>
@@ -170,7 +187,9 @@ Public Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="engine_8d_source.html#l00066">66</a> of file <a class="el" href="engine_8d_source.html">engine.d</a>.</p>
+<p>Struct to manage all data particular to the governing <a class="el" href="structengine_1_1GameInstance.html">GameInstance</a>. Requires initialized ResourceManager and SDL_Renderer references. </p>
+
+<p class="definition">Definition at line <a class="el" href="engine_8d_source.html#l00078">78</a> of file <a class="el" href="engine_8d_source.html">engine.d</a>.</p>
 
 </div>
 </div>
@@ -198,7 +217,39 @@ Public Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="engine_8d_source.html#l00113">113</a> of file <a class="el" href="engine_8d_source.html">engine.d</a>.</p>
+<p>Function to initialize the GameObjects. To be made data-driven. </p>
+
+<p class="definition">Definition at line <a class="el" href="engine_8d_source.html#l00137">137</a> of file <a class="el" href="engine_8d_source.html">engine.d</a>.</p>
+
+</div>
+</div>
+<a id="a79bb3b3f7899f060e1a2a89c8329c6fa" name="a79bb3b3f7899f060e1a2a89c8329c6fa"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a79bb3b3f7899f060e1a2a89c8329c6fa">&#9670;&#160;</a></span>LoadAnimationDelay()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void engine::GameData::LoadAnimationDelay </td>
+          <td>(</td>
+          <td class="paramtype">float&#160;</td>
+          <td class="paramname"><em>delay</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Updates mTimer's delay timer to the given amount of time (in milliseconds). </p>
+
+<p class="definition">Definition at line <a class="el" href="engine_8d_source.html#l00131">131</a> of file <a class="el" href="engine_8d_source.html">engine.d</a>.</p>
 
 </div>
 </div>
@@ -225,7 +276,9 @@ Public Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="engine_8d_source.html#l00096">96</a> of file <a class="el" href="engine_8d_source.html">engine.d</a>.</p>
+<p>Loads the mActionQueue with enemy Actions via Update. Will account for initiative once implemented. </p>
+
+<p class="definition">Definition at line <a class="el" href="engine_8d_source.html#l00115">115</a> of file <a class="el" href="engine_8d_source.html">engine.d</a>.</p>
 
 </div>
 </div>
@@ -252,7 +305,9 @@ Public Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="engine_8d_source.html#l00106">106</a> of file <a class="el" href="engine_8d_source.html">engine.d</a>.</p>
+<p>Checks if the player GameObject is still instantiated. </p>
+
+<p class="definition">Definition at line <a class="el" href="engine_8d_source.html#l00126">126</a> of file <a class="el" href="engine_8d_source.html">engine.d</a>.</p>
 
 </div>
 </div>
@@ -280,7 +335,39 @@ Public Attributes</h2></td></tr>
 </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="engine_8d_source.html#l00080">80</a> of file <a class="el" href="engine_8d_source.html">engine.d</a>.</p>
+<p>Renders the given MapResource. </p>
+
+<p class="definition">Definition at line <a class="el" href="engine_8d_source.html#l00098">98</a> of file <a class="el" href="engine_8d_source.html">engine.d</a>.</p>
+
+</div>
+</div>
+<a id="aea99499d1d9b5c16d0fbb2d1d16f869c" name="aea99499d1d9b5c16d0fbb2d1d16f869c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aea99499d1d9b5c16d0fbb2d1d16f869c">&#9670;&#160;</a></span>UpdateMapRenderScale()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">void engine::GameData::UpdateMapRenderScale </td>
+          <td>(</td>
+          <td class="paramtype">float&#160;</td>
+          <td class="paramname"><em>scale</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p>Updates the scale at which the map is rendered. Updates mStartX and mStartY to center the map. </p>
+
+<p class="definition">Definition at line <a class="el" href="engine_8d_source.html#l00090">90</a> of file <a class="el" href="engine_8d_source.html">engine.d</a>.</p>
 
 </div>
 </div>
@@ -297,7 +384,9 @@ Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="engine_8d_source.html#l00064">64</a> of file <a class="el" href="engine_8d_source.html">engine.d</a>.</p>
+<p>Holds Actions generated by enemies. </p>
+
+<p class="definition">Definition at line <a class="el" href="engine_8d_source.html#l00075">75</a> of file <a class="el" href="engine_8d_source.html">engine.d</a>.</p>
 
 </div>
 </div>
@@ -313,7 +402,9 @@ Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="engine_8d_source.html#l00062">62</a> of file <a class="el" href="engine_8d_source.html">engine.d</a>.</p>
+<p>Reference to the enemy GameObjects. </p>
+
+<p class="definition">Definition at line <a class="el" href="engine_8d_source.html#l00073">73</a> of file <a class="el" href="engine_8d_source.html">engine.d</a>.</p>
 
 </div>
 </div>
@@ -329,7 +420,9 @@ Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="engine_8d_source.html#l00058">58</a> of file <a class="el" href="engine_8d_source.html">engine.d</a>.</p>
+<p>Flag to determine whether to Update the player GameObject or the enemy GameObjects. </p>
+
+<p class="definition">Definition at line <a class="el" href="engine_8d_source.html#l00069">69</a> of file <a class="el" href="engine_8d_source.html">engine.d</a>.</p>
 
 </div>
 </div>
@@ -345,7 +438,9 @@ Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="engine_8d_source.html#l00061">61</a> of file <a class="el" href="engine_8d_source.html">engine.d</a>.</p>
+<p>Reference to the player GameObject. </p>
+
+<p class="definition">Definition at line <a class="el" href="engine_8d_source.html#l00072">72</a> of file <a class="el" href="engine_8d_source.html">engine.d</a>.</p>
 
 </div>
 </div>
@@ -361,7 +456,9 @@ Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="engine_8d_source.html#l00059">59</a> of file <a class="el" href="engine_8d_source.html">engine.d</a>.</p>
+<p>Flag for loading mActionQueue at the beginning of the enemies' turn. </p>
+
+<p class="definition">Definition at line <a class="el" href="engine_8d_source.html#l00070">70</a> of file <a class="el" href="engine_8d_source.html">engine.d</a>.</p>
 
 </div>
 </div>
@@ -377,7 +474,9 @@ Public Attributes</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="engine_8d_source.html#l00057">57</a> of file <a class="el" href="engine_8d_source.html">engine.d</a>.</p>
+<p>Member struct to govern time keeping responsibilities. </p>
+
+<p class="definition">Definition at line <a class="el" href="engine_8d_source.html#l00068">68</a> of file <a class="el" href="engine_8d_source.html">engine.d</a>.</p>
 
 </div>
 </div>
