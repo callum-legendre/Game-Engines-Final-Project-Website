@@ -1,0 +1,13 @@
+<map id="components::Component" name="components::Component">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,104,173,130"/>
+<area shape="rect" id="Node000002" href="$classcomponents_1_1_attack_component.html" title=" " alt="" coords="221,5,426,31"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="120,93,166,65,220,40,256,30,251,33,222,45,169,70,123,97"/>
+<area shape="rect" id="Node000003" href="$classcomponents_1_1_die_component.html" title=" " alt="" coords="230,55,417,80"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="168,98,261,79,257,82,169,103"/>
+<area shape="rect" id="Node000004" href="$classcomponents_1_1_flip_component.html" title=" " alt="" coords="229,104,418,130"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="188,114,231,116,226,118,189,119"/>
+<area shape="rect" id="Node000005" href="$classcomponents_1_1_move_component.html" title=" " alt="" coords="224,153,423,179"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="169,131,261,152,256,154,169,136"/>
+<area shape="rect" id="Node000006" href="$classcomponents_1_1_push_component.html" title=" " alt="" coords="225,203,422,228"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="122,136,169,164,222,189,256,202,251,202,220,194,166,168,121,141"/>
+</map>

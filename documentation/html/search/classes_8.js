@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['resourcemanager_0',['ResourceManager',['../classresourcemanager_1_1ResourceManager.html',1,'resourcemanager']]]
+  ['resourcemanager_0',['ResourceManager',['../classresource__manager_1_1_resource_manager.html',1,'resource_manager']]]
 ];

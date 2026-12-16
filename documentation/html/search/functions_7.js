@@ -1,8 +1,5 @@
 var searchData=
 [
-  ['render_0',['Render',['../structengine_1_1GameInstance.html#a05754af7a2d42d2d94584123a340735c',1,'engine::GameInstance']]],
-  ['rendermap_1',['RenderMap',['../structengine_1_1GameData.html#ad9855bf10af27c77c4b99831e6deda42',1,'engine::GameData']]],
-  ['reset_2',['Reset',['../structengine_1_1GameData_1_1Timer.html#a6c94d2fedae2aff14e06e7836b942034',1,'engine::GameData::Timer']]],
-  ['resetf_3',['ResetF',['../structengine_1_1GameData_1_1Timer.html#ab4d91c493e1d23fc6f27f5d2edb23b57',1,'engine::GameData::Timer']]],
-  ['run_4',['Run',['../structengine_1_1GameInstance.html#a699699262a740e123e6b3c406054085c',1,'engine::GameInstance']]]
+  ['handle_5finput_0',['handle_input',['../namespacedynamic__script__lib_1_1player__script.html#a6f10ed89ae7d5aec16cba0100277cddb',1,'dynamic_script_lib::player_script']]],
+  ['hasentity_1',['HasEntity',['../structresource__manager_1_1_map_resource.html#afc3cd0512d3e30091ee50fe237b29c30',1,'resource_manager::MapResource']]]
 ];

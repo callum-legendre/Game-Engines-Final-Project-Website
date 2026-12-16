@@ -1,0 +1,17 @@
+<map id="source/resource_manager.d" name="source/resource_manager.d">
+<area shape="rect" id="Node000001" title=" " alt="" coords="233,5,414,31"/>
+<area shape="rect" id="Node000002" title=" " alt="" coords="5,79,77,105"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="276,34,92,80,91,75,275,29"/>
+<area shape="rect" id="Node000003" title=" " alt="" coords="100,79,160,105"/>
+<area shape="poly" id="edge2_Node000001_Node000003" title=" " alt="" coords="294,31,176,77,174,72,288,32"/>
+<area shape="rect" id="Node000004" title=" " alt="" coords="185,79,252,105"/>
+<area shape="poly" id="edge3_Node000001_Node000004" title=" " alt="" coords="308,31,250,72,248,68,303,32"/>
+<area shape="rect" id="Node000005" title=" " alt="" coords="276,79,372,105"/>
+<area shape="poly" id="edge4_Node000001_Node000005" title=" " alt="" coords="326,29,326,65,322,62,322,33"/>
+<area shape="rect" id="Node000006" title=" " alt="" coords="396,79,467,105"/>
+<area shape="poly" id="edge5_Node000001_Node000006" title=" " alt="" coords="343,29,403,70,398,70,341,34"/>
+<area shape="rect" id="Node000007" title=" " alt="" coords="492,79,572,105"/>
+<area shape="poly" id="edge6_Node000001_Node000007" title=" " alt="" coords="359,29,485,73,479,74,358,34"/>
+<area shape="rect" id="Node000008" title=" " alt="" coords="596,79,675,105"/>
+<area shape="poly" id="edge7_Node000001_Node000008" title=" " alt="" coords="377,29,584,78,578,79,377,34"/>
+</map>

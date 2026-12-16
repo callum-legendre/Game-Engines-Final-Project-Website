@@ -1,0 +1,5 @@
+<map id="resource_manager::MapResource" name="resource_manager::MapResource">
+<area shape="rect" id="Node000001" title=" " alt="" coords="5,117,223,143"/>
+<area shape="rect" id="Node000002" href="$structresource__manager_1_1_sprite_resource.html" title=" " alt="" coords="29,5,199,46"/>
+<area shape="poly" id="edge1_Node000001_Node000002" title=" " alt="" coords="116,60,117,117,111,116,112,63"/>
+</map>
